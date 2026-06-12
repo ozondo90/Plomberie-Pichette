@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #E8761A;
+  --color-brand-orange-alpha: rgba(232, 118, 26, 0.70);
+  --color-brand-blue: #1E8FD5;
+  --color-brand-blue-alpha: rgba(30, 143, 213, 0.70);
+  --color-dark-bg: #2D2D2D;
+  --color-dark-card: #353535;
+  --color-dark-secondary: #404040;
+  --color-dark-text: #2D2D2D;
+  --color-grey-body: #8C8E90;
+  --color-grey-muted: #B2B4B6;
+  --color-light-bg: #F4F5F6;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-star-gold: #fcb900;
+  --color-green-accent: #61CE70;
+
+  --font-primary: "DM Sans", "Roboto", sans-serif;
+  --font-secondary: "Roboto", "Inter", sans-serif;
+  --font-tertiary: "Roboto Slab", serif;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Custom Animation Keyframes */
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(30, 143, 213, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(30, 143, 213, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(30, 143, 213, 0);
+  }
+}
+
+@keyframes play-ripple {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.35;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes scale-up {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Custom Helper Utility Classes */
+.play-ripple {
+  animation: play-ripple 2.2s infinite ease-out;
+}
+
+.scale-in-animation {
+  animation: scale-in 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scale-up 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px; /* matches header navigation height */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* Utility to ensure standard font faces load cleanly */
+.font-primary {
+  font-family: var(--font-primary);
+}
+
+.font-secondary {
+  font-family: var(--font-secondary);
+}
+
+.font-tertiary {
+  font-family: var(--font-tertiary);
+}

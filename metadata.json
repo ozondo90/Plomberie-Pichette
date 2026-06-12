@@ -1,0 +1,8 @@
+{
+  "name": "Plomberie Pichette Inc. Quebec",
+  "description": "Landing page de Plomberie Pichette Inc., entreprise d\u0027élites de plomberie certifiée CMMTQ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
